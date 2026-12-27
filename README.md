@@ -1,7 +1,7 @@
 <h1 align="center">👋 Hola, soy Kevin Shimizu Villagaray</h1>
 
 <p align="center">
-  🧠 Automation & AI Engineer &nbsp;·&nbsp; 🤖 Multi-Agent Systems &nbsp;·&nbsp; ☁️ Cloud & Backend
+  🧠 I & Automation Engineer &nbsp;·&nbsp; 🤖 Agentic Systems &nbsp;·&nbsp; ☁️ Cloud Solutions
 </p>
 
 <p align="center">
